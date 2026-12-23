@@ -1,0 +1,8 @@
+{
+  "name": "svoya-igra-358",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Своя игра 358 — multiplayer party quiz",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2", "socket.io": "^4.8.1"}
+}
